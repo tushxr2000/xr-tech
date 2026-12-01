@@ -1,0 +1,37 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="xrBg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E1065"/>
+      <stop offset="42%" stop-color="#6D28D9"/>
+      <stop offset="78%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#E9D5FF"/>
+    </linearGradient>
+    <radialGradient id="xrBloom1" cx="22%" cy="20%" r="58%">
+      <stop offset="0%" stop-color="#F5EEFF" stop-opacity="0.9"/>
+      <stop offset="52%" stop-color="#D8B4FE" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="xrBloom2" cx="82%" cy="82%" r="56%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#9333EA" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2E1065" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="xrRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#E9D5FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#xrBg)"/>
+  <rect width="120" height="120" rx="28" fill="url(#xrBloom1)"/>
+  <rect width="120" height="120" rx="28" fill="url(#xrBloom2)"/>
+  <ellipse cx="60" cy="60" rx="44" ry="20" transform="rotate(-28 60 60)" fill="none" stroke="url(#xrRing)" stroke-width="2.4" opacity="0.72"/>
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 38 L53 82" stroke-width="8.5"/>
+    <path d="M53 38 L27 82" stroke-width="8.5"/>
+    <path d="M67 82 L67 38 L83 38 C92 38 96 43.5 96 50.5 C96 57.5 92 63 83 63 L67 63" stroke-width="8.5"/>
+    <path d="M81 63 L95 82" stroke-width="8.5"/>
+  </g>
+  <circle cx="40" cy="60" r="4.2" fill="#5B21B6" stroke="#F3E8FF" stroke-width="1.8"/>
+  <path d="M92 25 L94.2 30.8 L100 33 L94.2 35.2 L92 41 L89.8 35.2 L84 33 L89.8 30.8 Z" fill="#FFFFFF" opacity="0.92"/>
+</svg>
